@@ -1,6 +1,6 @@
 ## Alex Elias
 
-I'm a robotics engineer with a PhD (pending conferral) from RPI. My work centers on inverse kinematics, motion planning, and control for robot arms and mobile robots.
+I'm a robotics engineer with a PhD from RPI. My work centers on inverse kinematics, motion planning, and control for robot arms and mobile robots.
 
 I solve real-world problems with math.
 
