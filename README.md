@@ -4,8 +4,6 @@ I'm a robotics engineer with a PhD from RPI. My work centers on inverse kinemati
 
 I solve real-world problems with math.
 
-**I'm currently open to full-time and consulting job opportunities! Please reach out on [LinkedIn](https://www.linkedin.com/in/alexander-elias/)**.
-
 ## Open-Source Software Contributions
 
 [rpiRobotics / **ik-geo**](https://github.com/rpiRobotics/ik-geo)  
